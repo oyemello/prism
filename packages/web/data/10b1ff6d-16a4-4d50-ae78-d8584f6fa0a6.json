@@ -1,0 +1,351 @@
+{
+  "id": "10b1ff6d-16a4-4d50-ae78-d8584f6fa0a6",
+  "name": "IBM Carbon – Web (White)",
+  "createdAt": "2026-03-06T16:10:03.984Z",
+  "updatedAt": "2026-03-06T16:10:03.984Z",
+  "tokenSets": [
+    {
+      "id": "9e675b7e-7253-44f6-a734-b5cada3ad4a2",
+      "name": "carbon/global",
+      "tokens": {
+        "color": {
+          "brand": {
+            "primary": {
+              "$value": "#0f62fe",
+              "$type": "color"
+            },
+            "primary-hover": {
+              "$value": "#0050e6",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "#393939",
+              "$type": "color"
+            }
+          },
+          "background": {
+            "default": {
+              "$value": "#ffffff",
+              "$type": "color"
+            },
+            "hover": {
+              "$value": "#e8e8e8",
+              "$type": "color"
+            },
+            "active": {
+              "$value": "#c6c6c6",
+              "$type": "color"
+            },
+            "selected": {
+              "$value": "#e0e0e0",
+              "$type": "color"
+            }
+          },
+          "surface": {
+            "01": {
+              "$value": "#f4f4f4",
+              "$type": "color"
+            },
+            "02": {
+              "$value": "#ffffff",
+              "$type": "color"
+            },
+            "03": {
+              "$value": "#e0e0e0",
+              "$type": "color"
+            },
+            "04": {
+              "$value": "#8d8d8d",
+              "$type": "color"
+            }
+          },
+          "text": {
+            "primary": {
+              "$value": "#161616",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "#525252",
+              "$type": "color"
+            },
+            "placeholder": {
+              "$value": "#a8a8a8",
+              "$type": "color"
+            },
+            "disabled": {
+              "$value": "#c6c6c6",
+              "$type": "color"
+            },
+            "on-color": {
+              "$value": "#ffffff",
+              "$type": "color"
+            },
+            "inverse": {
+              "$value": "#ffffff",
+              "$type": "color"
+            }
+          },
+          "icon": {
+            "primary": {
+              "$value": "#161616",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "#525252",
+              "$type": "color"
+            },
+            "disabled": {
+              "$value": "#c6c6c6",
+              "$type": "color"
+            },
+            "on-color": {
+              "$value": "#ffffff",
+              "$type": "color"
+            },
+            "inverse": {
+              "$value": "#ffffff",
+              "$type": "color"
+            }
+          },
+          "border": {
+            "subtle": {
+              "$value": "#e0e0e0",
+              "$type": "color"
+            },
+            "strong": {
+              "$value": "#8d8d8d",
+              "$type": "color"
+            },
+            "inverse": {
+              "$value": "#161616",
+              "$type": "color"
+            },
+            "interactive": {
+              "$value": "#0f62fe",
+              "$type": "color"
+            }
+          },
+          "support": {
+            "error": {
+              "$value": "#da1e28",
+              "$type": "color"
+            },
+            "error-hover": {
+              "$value": "#b81921",
+              "$type": "color"
+            },
+            "warning": {
+              "$value": "#f1c21b",
+              "$type": "color"
+            },
+            "success": {
+              "$value": "#198038",
+              "$type": "color"
+            },
+            "info": {
+              "$value": "#0043ce",
+              "$type": "color"
+            }
+          },
+          "interactive": {
+            "default": {
+              "$value": "#0f62fe",
+              "$type": "color"
+            },
+            "hover": {
+              "$value": "#0050e6",
+              "$type": "color"
+            },
+            "active": {
+              "$value": "#002d9c",
+              "$type": "color"
+            },
+            "selected": {
+              "$value": "#d0e2ff",
+              "$type": "color"
+            },
+            "focus": {
+              "$value": "#0f62fe",
+              "$type": "color"
+            }
+          }
+        },
+        "spacing": {
+          "10": {
+            "$value": "64px",
+            "$type": "spacing"
+          },
+          "11": {
+            "$value": "80px",
+            "$type": "spacing"
+          },
+          "12": {
+            "$value": "96px",
+            "$type": "spacing"
+          },
+          "01": {
+            "$value": "2px",
+            "$type": "spacing"
+          },
+          "02": {
+            "$value": "4px",
+            "$type": "spacing"
+          },
+          "03": {
+            "$value": "8px",
+            "$type": "spacing"
+          },
+          "04": {
+            "$value": "12px",
+            "$type": "spacing"
+          },
+          "05": {
+            "$value": "16px",
+            "$type": "spacing"
+          },
+          "06": {
+            "$value": "24px",
+            "$type": "spacing"
+          },
+          "07": {
+            "$value": "32px",
+            "$type": "spacing"
+          },
+          "08": {
+            "$value": "40px",
+            "$type": "spacing"
+          },
+          "09": {
+            "$value": "48px",
+            "$type": "spacing"
+          }
+        },
+        "font": {
+          "family": {
+            "sans": {
+              "$value": "'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif",
+              "$type": "fontFamily"
+            },
+            "mono": {
+              "$value": "'IBM Plex Mono', 'Menlo', 'DejaVu Sans Mono', monospace",
+              "$type": "fontFamily"
+            }
+          },
+          "size": {
+            "xs": {
+              "$value": "12px",
+              "$type": "fontSize"
+            },
+            "sm": {
+              "$value": "14px",
+              "$type": "fontSize"
+            },
+            "md": {
+              "$value": "16px",
+              "$type": "fontSize"
+            },
+            "lg": {
+              "$value": "20px",
+              "$type": "fontSize"
+            },
+            "xl": {
+              "$value": "24px",
+              "$type": "fontSize"
+            },
+            "2xl": {
+              "$value": "32px",
+              "$type": "fontSize"
+            },
+            "3xl": {
+              "$value": "42px",
+              "$type": "fontSize"
+            },
+            "4xl": {
+              "$value": "54px",
+              "$type": "fontSize"
+            }
+          },
+          "weight": {
+            "light": {
+              "$value": "300",
+              "$type": "fontWeight"
+            },
+            "regular": {
+              "$value": "400",
+              "$type": "fontWeight"
+            },
+            "semibold": {
+              "$value": "600",
+              "$type": "fontWeight"
+            }
+          },
+          "line-height": {
+            "tight": {
+              "$value": "1.28572",
+              "$type": "lineHeight"
+            },
+            "normal": {
+              "$value": "1.5",
+              "$type": "lineHeight"
+            },
+            "loose": {
+              "$value": "1.75",
+              "$type": "lineHeight"
+            }
+          }
+        },
+        "border-radius": {
+          "none": {
+            "$value": "0px",
+            "$type": "borderRadius"
+          },
+          "sm": {
+            "$value": "4px",
+            "$type": "borderRadius"
+          },
+          "md": {
+            "$value": "8px",
+            "$type": "borderRadius"
+          }
+        },
+        "motion": {
+          "duration": {
+            "fast": {
+              "$value": "70ms",
+              "$type": "string"
+            },
+            "moderate": {
+              "$value": "150ms",
+              "$type": "string"
+            },
+            "slow": {
+              "$value": "240ms",
+              "$type": "string"
+            },
+            "slow-2": {
+              "$value": "400ms",
+              "$type": "string"
+            }
+          },
+          "easing": {
+            "standard": {
+              "$value": "cubic-bezier(0.2, 0, 0.38, 0.9)",
+              "$type": "string"
+            },
+            "entrance": {
+              "$value": "cubic-bezier(0, 0, 0.38, 0.9)",
+              "$type": "string"
+            },
+            "exit": {
+              "$value": "cubic-bezier(0.2, 0, 1, 0.9)",
+              "$type": "string"
+            }
+          }
+        }
+      },
+      "sortOrder": 0
+    }
+  ],
+  "themes": [],
+  "syncConfig": null
+}

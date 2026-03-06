@@ -1,0 +1,20 @@
+{
+  "name": "@prism-ds/cli",
+  "version": "0.1.0",
+  "description": "Build design tokens from JSON to CSS/JS/Swift/XML",
+  "bin": {
+    "prism": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "tokens:build": "node dist/index.js"
+  },
+  "dependencies": {
+    "@prism-ds/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  }
+}

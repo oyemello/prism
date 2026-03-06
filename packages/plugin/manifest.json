@@ -1,0 +1,12 @@
+{
+  "name": "Prism",
+  "id": "prism-plugin",
+  "api": "1.0.0",
+  "main": "dist/plugin/code.js",
+  "ui": "dist/ui/index.html",
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": ["https://api.github.com", "https://*.supabase.co"]
+  },
+  "permissions": ["currentuser"]
+}
